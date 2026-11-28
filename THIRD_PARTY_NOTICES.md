@@ -1066,3 +1066,8 @@ INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES WHATSOEVER RESULTING FROM
 LOSS OF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR
 OTHER TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR
 PERFORMANCE OF THIS SOFTWARE.
+
+## PDF export · @pdf-lib/fontkit
+
+The annotated PDF exporter uses @pdf-lib/fontkit 1.1.1 (MIT) to read and subset fonts.
+Package and upstream attribution: https://www.npmjs.com/package/@pdf-lib/fontkit/v/1.1.1
