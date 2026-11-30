@@ -24,8 +24,8 @@
     "zh_CN": "源生笔迹"
   },
   "description": {
-    "default": "Write in notes and PDFs. Keep imported papers in a dedicated notebook and link a handwritten excerpt to the passage where you are writing.",
-    "zh_CN": "在正文、白板和 PDF 上写画。导入的 PDF 收进资料本，圈住公式和批注即可引用到正文，两边都能点回去。"
+    "default": "Handwrite directly in SiYuan notes, whiteboards, and PDFs! Expand PDF margins, add hand-drawn wavy underlines, export vector PDFs, and link excerpts back to your notes.",
+    "zh_CN": "直接在思源正文、白板和 PDF 上手写批注！支持 PDF 左右扩充留白、手写波浪下划线、矢量 PDF 导出、模板插页与跨页圈选双链，怎么顺手怎么写。"
   },
   "readme": {
     "default": "README.md"
