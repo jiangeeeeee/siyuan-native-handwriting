@@ -2,7 +2,7 @@
   "name": "siyuan-native-handwriting",
   "author": "jiangeeeeee",
   "url": "https://github.com/jiangeeeeee/siyuan-native-handwriting",
-  "version": "0.16.16",
+  "version": "0.17.0",
   "minAppVersion": "3.8.4",
   "backends": [
     "windows",
