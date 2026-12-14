@@ -1,134 +1,72 @@
 # 🖋️ 源生笔迹
 
-在思源里读讲义，遇到一道好题，顺手画出曲线，在题下写两行推导。下次复习，点一下笔记里的引用，就能回到那一页。
+在思源正文、白板和 PDF 上手写画图。「源生笔迹-PDF仓库」按分类收好讲义，点封面就能打开。双击 PDF 页面打字、贴图，拖动块前的图标就能换位置。圈住题目，引用到正文，点链接跳回原页。
 
-[📦 下载 0.17.1](https://github.com/jiangeeeeee/siyuan-native-handwriting/releases/download/v0.17.1/package.zip)　适用于思源笔记 **3.8.4 及以上版本**
+[📦 下载 0.17.2](https://github.com/jiangeeeeee/siyuan-native-handwriting/releases/download/v0.17.2/package.zip)　适用于思源笔记 **3.8.4 及以上版本**
 
-## ✨ 这次更新 · 0.17.1
+## ✨ 0.17.2 新功能
 
-| ✂️ 删掉批注块，保留 PDF 页面 | 🖋️ 把摘录插在光标处 |
-| --- | --- |
-| 点块前的图标，选「删除」。删掉最后一个文字框，PDF 页面和手写笔迹都还在。删错了，可以撤销。 | 在正文里点好位置，再去 PDF 圈选，点「引用到正文」。默认插在刚才的光标处。想换一篇笔记，展开「插入位置」，直接选最近的文档，或搜索标题、路径，引用会追加到所选文档末尾。 |
+| 📚 源生笔迹-PDF仓库 |
+| :--- |
+| 每个分类是一篇思源文档。讲义、习题、论文各放一架，点封面就能继续写。书名下方显示页数和上次编辑时间。 |
+| ![在同一书架上切换每行四份和三份](https://raw.githubusercontent.com/jiangeeeeee/siyuan-native-handwriting/v0.17.2/docs/demos/v0172-shelf.gif) |
+| 每个分类都能单独设置，每行排 **1 至 6 份**。窗口变窄时，书架会自动减少列数。 |
 
-| 🗑️ 删除 PDF 前，先看看哪些笔记在用 | ↩️ 删错了，找回整份笔记 |
-| --- | --- |
-| 右键正文里的 PDF 链接，选「删除 PDF」。只想去掉链接，点「仅移除当前引用」。想连同原件、资料本索引和页面笔记一起删除，点「删除整份 PDF」。在资料本里右键文档，或打开 PDF 工具栏的「更多」，也能找到删除入口。 | 如果还有别的笔记引用这份 PDF，或资料本下有其他子文档，插件会阻止整份删除。删除整份 PDF 前会自动备份，备份会占用工作空间。想找回原件、批注和手写笔记，点「更多 → 恢复已删除的 PDF」。 |
+| 📥 导入时选好分类 | ✍️ 把答案挪到题目旁 |
+| :--- | :--- |
+| 在正文点「插入 PDF」，或在书架点「导入 PDF」。选好文件后挑一个分类，也可以当场新建。 | 在 PDF 页面上双击，打字或贴图。拖动块前的小图标，就能在本页换位置。原文和整页都留在原处。 |
+| ![导入讲义时新建考前复习分类](https://raw.githubusercontent.com/jiangeeeeee/siyuan-native-handwriting/v0.17.2/docs/demos/v0172-import.gif) | ![拖动解答块，调整它与波形图的距离](https://raw.githubusercontent.com/jiangeeeeee/siyuan-native-handwriting/v0.17.2/docs/demos/v0172-drag.gif) |
+| 想换分类，点书名旁的「… → 移动到分类」。 | 拖到一半按 Esc 取消，松手后也可以撤销。 |
+
+| 🗂️ 以前的 PDF 在哪儿？ | 打开「源生笔迹-PDF仓库 → 未分类」。原来的文档仍然保留，点书架上方的眼睛图标，就能在文档树里看到。 |
+| :--- | :--- |
 
 ## 🧰 已有功能
 
-### 🎨 书写与外观
+### 📖 读讲义，做批注
 
-| 🎨 给工具栏换个样子 |
-| --- |
-| 打开「更多 → 主题与外观」。喜欢纸笔的质感，可以试试「朱笺」和「铅印」。画图时有带标尺的「制图室」，夜读有「暗房」。还有清爽的「竹影」和圆滚滚的「杏仁糖」。 |
-| ![依次试用朱笺、制图室、竹影、暗房、杏仁糖和铅印](docs/demos/v0170-themes.gif) |
+| 功能 | 用法 | 动图 |
+| :--- | :--- | :--- |
+| 🧭 翻页 | 点大纲跳到章节，在缩略图下输入页码，按回车直达。 | [大纲](https://raw.githubusercontent.com/jiangeeeeee/siyuan-native-handwriting/v0.17.2/docs/demos/v0150-outline.gif) · [跳页](https://raw.githubusercontent.com/jiangeeeeee/siyuan-native-handwriting/v0.17.2/docs/demos/v01616-jump.gif) |
+| ⭐ 收藏 | 点亮缩略图上的小星星，复习时打开「收藏」，集中看这一组题。 | [收藏](https://raw.githubusercontent.com/jiangeeeeee/siyuan-native-handwriting/v0.17.2/docs/demos/v01616-favorites.gif) |
+| 🖍️ 画重点 | 鼠标拖选 PDF 原文，添一条波浪下划线，或给整句涂上高亮。原文需要能选中文字。 | [标注](https://raw.githubusercontent.com/jiangeeeeee/siyuan-native-handwriting/v0.17.2/docs/demos/v01616-markup.gif) |
+| 📝 写解答 | 双击建块，回车另起一块。清空文字后点别处，空块自动消失，只有图片的块会保留。也可以从块菜单删除，保留页面和手写。 | [图文混排](https://raw.githubusercontent.com/jiangeeeeee/siyuan-native-handwriting/v0.17.2/docs/demos/v0170-blocks.gif) |
+| 🔗 摘录回正文 | 圈住原题和笔迹，点「引用到正文」，默认插在刚才的光标处。展开「插入位置」可另选文档。点正文链接回到原页，点页上角标查看引用。 | [跳回原题](https://raw.githubusercontent.com/jiangeeeeee/siyuan-native-handwriting/v0.17.2/docs/demos/v0160-backlink.gif) |
+| ↕️ 插入空间 | 从缺了一步推导的地方向下拖，下面的笔迹跟着下移，原题不动。想带上图文块，在「更多 → PDF 页面」里勾选一起移动。 | [腾出空白](https://raw.githubusercontent.com/jiangeeeeee/siyuan-native-handwriting/v0.17.2/docs/demos/v0170-space.gif) |
+| 📐 加页和扩页 | 用「插入页」加一张方格纸或横线纸，用「扩充页面」加宽页边。右键或长按缩略图，可在前后插入空白页。 | [扩页](https://raw.githubusercontent.com/jiangeeeeee/siyuan-native-handwriting/v0.17.2/docs/demos/v016-pages.gif) · [插页](https://raw.githubusercontent.com/jiangeeeeee/siyuan-native-handwriting/v0.17.2/docs/demos/v01616-blank.gif) |
+| 📑 整页整理 | 右键或长按缩略图，复制、剪切整页。在同一思源窗口打开另一份 PDF，也能连同笔迹和图文块一起粘贴。 | [复制](https://raw.githubusercontent.com/jiangeeeeee/siyuan-native-handwriting/v0.17.2/docs/demos/v01616-transfer.gif) · [剪切](https://raw.githubusercontent.com/jiangeeeeee/siyuan-native-handwriting/v0.17.2/docs/demos/v01616-cut.gif) |
+| 🧽 重新做题 | 从橡皮里选「清除本页手写笔迹」，保留高亮、图形和思源块。清错了可以撤销。 | [清除手写](https://raw.githubusercontent.com/jiangeeeeee/siyuan-native-handwriting/v0.17.2/docs/demos/v01616-erase.gif) |
+| 📤 对照与分享 | 在「更多 → PDF 页面」打开原 PDF。圈出一道题导出 PNG，或把带批注的讲义另存为 PDF。 | [看原件](https://raw.githubusercontent.com/jiangeeeeee/siyuan-native-handwriting/v0.17.2/docs/demos/v0170-original.gif) · [导出](https://raw.githubusercontent.com/jiangeeeeee/siyuan-native-handwriting/v0.17.2/docs/demos/v016-export.gif) |
 
-| 🫧 调一款自己的「海盐」 | ✍️ 一笔画完正弦曲线 |
-| --- | --- |
-| 点「新建主题」，挑个样式，配上薄荷绿底和深青色按钮。边调边看，满意就保存。最多能存 16 套配色，写过的字保留原来的墨色。 | 平板上快写时，能马上画出的一段就不用等到下一帧。铅笔只补画新添的纹理，收笔时按实际落下的点保存。 |
-| ![用取色器和色值调出海盐主题](docs/demos/v0170-palette.gif) | ![用钢笔画正弦波，再用铅笔圈出一个周期](docs/demos/v0170-ink.gif) |
+### 🖋️ 手写、画图和白板
 
-| 📝 在 PDF 题目下直接作答 | ↕️ 漏了一步推导？往下拉一行 |
-| --- | --- |
-| 双击空白处就能打字、贴图，按回车另起一块。写完拿笔圈出答案，翻页再回来，图片和文字都留在题旁。 | 选「插入空间」向下拖，原题留在原处。连续拉开几次，也可以一步步撤销、重做。 |
-| ![双击题下空白，输入答案并用笔标记](docs/demos/v0170-blocks.gif) | ![把答案和笔迹一起下移，撤销后再重做](docs/demos/v0170-space.gif) |
+| 功能 | 用法 | 动图 |
+| :--- | :--- | :--- |
+| 📓 随文批注 | 在段落、公式和图片旁落笔。前面添一段文字，批注会跟着对应的段落移动。 | [正文手写](https://raw.githubusercontent.com/jiangeeeeee/siyuan-native-handwriting/v0.17.2/docs/demos/01-writing.gif) |
+| ✒️ 选笔调色 | 钢笔写公式，铅笔打草稿，马克笔划重点。压感、粗细、稳定性和透明度都能调，常用墨色存进色卡。 | [选笔](https://raw.githubusercontent.com/jiangeeeeee/siyuan-native-handwriting/v0.17.2/docs/demos/02-brushes.gif) · [快写](https://raw.githubusercontent.com/jiangeeeeee/siyuan-native-handwriting/v0.17.2/docs/demos/v0170-ink.gif) |
+| 🖐️ 笔和鼠标 | 笔写字，单指翻页，双指缩放。用鼠标画图时，勾选「鼠标参与手写」。 | [平板](https://raw.githubusercontent.com/jiangeeeeee/siyuan-native-handwriting/v0.17.2/docs/demos/v016-tablet.gif) · [鼠标](https://raw.githubusercontent.com/jiangeeeeee/siyuan-native-handwriting/v0.17.2/docs/demos/v016-mouse.gif) |
+| ➰ 圈选笔迹 | 沿着一行字画一圈，拖动、复制或剪切这几笔，选框保留手绘轮廓。 | [圈选](https://raw.githubusercontent.com/jiangeeeeee/siyuan-native-handwriting/v0.17.2/docs/demos/v01616-lasso.gif) |
+| 🎨 工具栏 | 拖动手柄换位置，调整大小和透明度。在「更多 → 主题与外观」里选六套内置主题，还能保存 16 套自己的配色。 | [位置](https://raw.githubusercontent.com/jiangeeeeee/siyuan-native-handwriting/v0.17.2/docs/demos/v01616-toolbar.gif) · [主题](https://raw.githubusercontent.com/jiangeeeeee/siyuan-native-handwriting/v0.17.2/docs/demos/v0170-themes.gif) · [调色](https://raw.githubusercontent.com/jiangeeeeee/siyuan-native-handwriting/v0.17.2/docs/demos/v0170-palette.gif) |
+| 📏 作图 | 选好坐标系，拖出大小，再画曲线。还有直尺、圆规、流程图和电路符号。 | [坐标图](https://raw.githubusercontent.com/jiangeeeeee/siyuan-native-handwriting/v0.17.2/docs/demos/v016-axes.gif) |
+| 🗒️ 白板 | 一篇笔记可建多张白板。拖动小地图找回板书，插回正文后，点链接继续写。 | [小地图](https://raw.githubusercontent.com/jiangeeeeee/siyuan-native-handwriting/v0.17.2/docs/demos/v0170-board.gif) · [双链](https://raw.githubusercontent.com/jiangeeeeee/siyuan-native-handwriting/v0.17.2/docs/demos/07-whiteboard-backlink.gif) |
+| 🔦 课堂演示 | 把题目和答案放在不同图层，讲到哪一步再显示。激光笔划过的轨迹会自动淡出。 | [图层](https://raw.githubusercontent.com/jiangeeeeee/siyuan-native-handwriting/v0.17.2/docs/demos/08-layers.gif) · [激光笔](https://raw.githubusercontent.com/jiangeeeeee/siyuan-native-handwriting/v0.17.2/docs/demos/09-laser.gif) |
 
-| 📖 对照原题，再回到解答 | 🗺️ 白板再大，也能找到那幅图 |
-| --- | --- |
-| 从「更多 → PDF 页面 → 打开原 PDF」看原件。想接着写，在阅读器点「页面笔记」，刚才的解答和圈画都在。 | 拖动小地图里的视框，直接从一幅图移到另一幅。拖动时减少了重复绘制，讲题时来回对照更方便。 |
-| ![打开原 PDF 对照题目，再回到有答案的页面笔记](docs/demos/v0170-original.gif) | ![拖动白板小地图，切换不同的花瓣曲线](docs/demos/v0170-board.gif) |
+### 🗃️ 整理与备份
 
-| 📚 整页剪切 | 💾 边写边备份 |
-| --- | --- |
-| 跨 PDF 剪切中途被打断，重试时会先核对目标页。确认内容保存完整后，才从原笔记移走这一页。 | 自动备份期间又添了几笔，这些改动会留给下一次备份。 |
+| 操作 | 用法 |
+| :--- | :--- |
+| 🗑️ 移除链接或删除整份 PDF | 右键正文里的 PDF 链接，选「删除 PDF」。只想去掉这处链接，选「仅移除当前引用」。要删除整份，也可以从书架封面右键菜单进入。 |
+| ↩️ 恢复 PDF | 删除整份前会检查引用和子文档，并在工作空间保存备份。需要找回时，点「更多 → 恢复已删除的 PDF」。 |
+| 💾 备份笔迹 | [同步](https://raw.githubusercontent.com/jiangeeeeee/siyuan-native-handwriting/v0.17.2/docs/demos/v0160-sync.gif)期间，插件会等思源应用完改动再保存。自动备份只处理有改动的文档，也可[导出 JSON](https://raw.githubusercontent.com/jiangeeeeee/siyuan-native-handwriting/v0.17.2/docs/demos/v016-backup.gif) 留存。 |
 
-### 📚 从一份讲义到一本错题集
-
-| 📂 收好讲义 | 🧭 按章节翻页 |
-| --- | --- |
-| 在正文点「插入 PDF」。首次导入会建立资料本，以后从资料本或原笔记的附件链接都能打开，标题默认用 PDF 原名。 | 展开侧栏，点大纲里的章节名。遇到没有目录的讲义，就用缩略图翻页。 |
-| ![收好讲义](docs/demos/v0160-library.gif) | ![按章节翻页](docs/demos/v0150-outline.gif) |
-
-| ⭐ 收藏好题 | 🔢 直达第几页 |
-| --- | --- |
-| 点亮缩略图右上角的小星星，再到「收藏」里集中复习。再点一次星星就能取消。 | 在缩略图下方输入页码，按回车或点一下别处就能跳转。插入草稿页后，总页数也会更新。 |
-| ![收藏好题](docs/demos/v01616-favorites.gif) | ![直达第几页](docs/demos/v01616-jump.gif) |
-
-| 📑 复制整页到错题本 | ✂️ 调整题目顺序 |
-| --- | --- |
-| 右键点缩略图，平板上长按，选「复制整页」。在同一思源窗口打开另一份 PDF，选一页粘贴到它前面或后面。手写、图片和文字块一起过去。 | 选「剪切整页」，再到目标位置粘贴。可以在同一份讲义里换顺序，也可以把整页挪到另一份 PDF。 |
-| ![复制整页到错题本](docs/demos/v01616-transfer.gif) | ![调整题目顺序](docs/demos/v01616-cut.gif) |
-
-| 📄 在题后加一张空白页 | 📐 加宽页边，换张方格纸 |
-| --- | --- |
-| 在缩略图上右键或长按，选「在前面插入空白页」或「在后面插入空白页」，给解答留足地方。 | 用「扩充页面」给页边批注腾地方。要画坐标或列算式，点「插入页」添加方格纸或横线纸。 |
-| ![在题后加一张空白页](docs/demos/v01616-blank.gif) | ![加宽页边，换张方格纸](docs/demos/v016-pages.gif) |
-
-### 🖍️ 在 PDF 上做批注
-
-| 🖊️ 给原文画重点 | 🖼️ 文字和图片放在一起 |
-| --- | --- |
-| 鼠标拖选文字，选高亮或波浪下划线。这个操作需要 PDF 本身有可选中的文字。 | 双击建块，贴上示意图，再按回车写图注。清空文字后点别处，空块会自动收起，只有图片的块会保留。 |
-| ![给原文画重点](docs/demos/v01616-markup.gif) | ![文字和图片放在一起](docs/demos/v01616-blocks.gif) |
-
-| ↕️ 让笔迹和文字一起移动 | 🧽 清空手写，重做这道题 |
-| --- | --- |
-| 「插入空间」默认下移起始线下方的手写。要带上图文块，在「更多 → PDF 页面」勾选「插入空间的时候同时移动思源块」。 | 在橡皮里点「清除本页手写笔迹」。高亮、图形和思源块还在，点一次撤销就能找回解答。 |
-| ![让笔迹和文字一起移动](docs/demos/v01615-space.gif) | ![清空手写，重做这道题](docs/demos/v01616-erase.gif) |
-
-| 🔗 把题目摘回正文 | 📍 从笔记回到原题 |
-| --- | --- |
-| 圈住原文和手写，点「引用到正文」。小窗会填好文件名、页码和时间，默认插到打开 PDF 前的正文光标处，也能另选位置。 | 引用链接在上，截图在下。点链接回到题旁，页上的小角标和侧栏里的「引用」都能帮你找到摘录。 |
-| ![把题目摘回正文](docs/demos/v01615-quote.gif) | ![从笔记回到原题](docs/demos/v0160-backlink.gif) |
-
-| ➰ 单独挪动一行手写 | 📤 分享讲义或一道题 |
-| --- | --- |
-| 用套索沿笔迹画一圈，拖着选区移到空白处。选框沿用手绘轮廓，不挡住旁边的字。 | 圈住局部，导出 PNG。想发整份讲义，可以导出带标注的 PDF 副本，放大后仍能看清矢量笔迹。 |
-| ![单独挪动一行手写](docs/demos/v01616-lasso.gif) | ![分享讲义或一道题](docs/demos/v016-export.gif) |
-
-### 🖋️ 正文手写与画笔
-
-| 📓 把批注写在段落旁 | ✍️ 从起笔写到收笔 |
-| --- | --- |
-| 在段落、公式或图片旁落笔。前面补了一段文字，批注会跟着对应的段落移动。 | 笔尖落下先画墨点，移动时只重画变化的笔尾。写长公式时，也能一笔接着一笔。 |
-| ![把批注写在段落旁](docs/demos/01-writing.gif) | ![从起笔写到收笔](docs/demos/v01616-writing.gif) |
-
-| 🎨 调一支顺手的笔 | 🧰 调整工具栏 |
-| --- | --- |
-| 钢笔、铅笔、马克笔和彩笔各有笔触。压感、稳定性、粗细、透明度分开调，常用墨色存进色卡。 | 拖动手柄换位置，按需折叠。大小和透明度可以单独调，窗口变窄时左右滑动就能找到其他工具。 |
-| ![调一支顺手的笔](docs/demos/02-brushes.gif) | ![调整工具栏](docs/demos/v01616-toolbar.gif) |
-
-| 🖐️ 笔写字，手翻页 | 🖱️ 鼠标也能画 |
-| --- | --- |
-| 笔尖写字，单指滚动，双指缩放看细节。用手势撤销后，手指还能接着翻页。 | 默认用鼠标选原文。勾选「鼠标参与手写」就能直接画，换回数位笔继续写。 |
-| ![笔写字，手翻页](docs/demos/v016-tablet.gif) | ![鼠标也能画](docs/demos/v016-mouse.gif) |
-
-### 🧑‍🏫 白板与课堂演示
-
-| 📏 画一张坐标图 | 🗒️ 白板上推演，正文里回看 |
-| --- | --- |
-| 在「插入图形」里选坐标系，拖出大小，再画曲线。还有直尺、圆规、流程图和电路符号可用。 | 一篇笔记可以有多张白板。把板书插回正文，保留双链，下次点开接着推。 |
-| ![画一张坐标图](docs/demos/v016-axes.gif) | ![白板上推演，正文里回看](docs/demos/07-whiteboard-backlink.gif) |
-
-| 🗂️ 分层讲解 | 🔦 用激光笔指重点 |
-| --- | --- |
-| 把题干和答案放到不同图层，先藏起答案，讲到哪一步再显示。锁定题干，就能单独改解答。 | 在讲义上沿着关键步骤划过，轨迹会自动淡出。停留多久可以自己调。 |
-| ![分层讲解](docs/demos/08-layers.gif) | ![用激光笔指重点](docs/demos/09-laser.gif) |
-
-### 💾 同步与备份
-
-| 🔄 等同步完成再保存 | 🗃️ 单独存一份笔迹 |
-| --- | --- |
-| 思源正在应用同步改动时，插件会先等一等，同步结束后再写入笔迹。 | 自动备份只处理有改动的文档。要迁移或留档，也可以把笔迹导出为 JSON 文件。 |
-| ![等同步完成再保存](docs/demos/v0160-sync.gif) | ![单独存一份笔迹](docs/demos/v016-backup.gif) |
-
-> 💡 iPad 上如果 Apple Pencil 无法落笔，可以在系统设置里关闭「随手写」后重试。
+> 💡 在 iPad 上用 Apple Pencil 写不出字时，可先关闭系统设置里的「随手写」再试。
 
 ## 🗓️ 版本记录
 
 | 版本 | 更新 |
 | --- | --- |
-| **0.17.1** | 修复删除最后一个批注块时 PDF 页面一并消失的问题。圈选摘录默认插在正文光标处，也可从下拉菜单选择其他文档。删除整份 PDF 前会检查引用并备份，删错后可以恢复。 |
+| **0.17.2** | 新增「源生笔迹-PDF仓库」。导入时可选分类，书架按封面找书，每行可排 1 至 6 份。修复拖动页内图文块时整页消失、块掉到页间的问题。 |
+| 0.17.1 | 修复删除最后一个批注块时 PDF 页面一并消失的问题。圈选摘录默认插在正文光标处，也可从下拉菜单选择其他文档。删除整份 PDF 前会检查引用并备份，删错后可以恢复。 |
 | 0.17.0 | 增加六套内置主题和自定义主题，优化平板笔迹预览。修复 PDF 块编辑、整页复制和剪切、插入空间、原件入口及白板交互问题。 |
 | 0.16.16 | 缩略图支持收藏、按页码跳转、前后插空白页，以及同一窗口内跨 PDF 复制和剪切整页。手绘套索保留原来的轮廓，工具栏图标统一对齐。 |
 | 0.16.15 | 新增清除本页手写、拖动插入空间和引用小窗。空块自动收起，页面笔记沿用 PDF 原名，鼠标可切换选字与手写。 |
@@ -146,7 +84,7 @@
 | 0.16.3 | 更新插件首页说明，程序沿用 0.16.1 正式版。 |
 | 0.16.2 · 测试版 | 平板正文优先画出首点，第一段移动轨迹提前显示。 |
 | 0.16.1 | 正文、白板和 PDF 合并同一帧内的笔尾重绘，保留有效采样点。 |
-| 0.16.0 | 新增 PDF 资料本、光标处摘录和同步期间的延后写入。 |
+| 0.16.0 | 导入的 PDF 自动归档，摘录可插到光标处，同步结束后再写入笔迹。 |
 | 0.15.1 | 修复标题区域旧批注定位和白板撤销，加入三极管与笔尖标记。 |
 | 0.15.0 | 优化长正文和 PDF 的落笔响应，加入大纲、缩略图和六套主题。 |
 | 0.14.16 | PDF 支持双指缩放，扩展平板手写与工程绘图工具。 |
