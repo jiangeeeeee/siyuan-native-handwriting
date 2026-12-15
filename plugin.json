@@ -2,7 +2,7 @@
   "name": "siyuan-native-handwriting",
   "author": "jiangeeeeee",
   "url": "https://github.com/jiangeeeeee/siyuan-native-handwriting",
-  "version": "0.17.2",
+  "version": "0.17.3",
   "minAppVersion": "3.8.4",
   "backends": [
     "windows",
@@ -24,8 +24,8 @@
     "zh_CN": "源生笔迹"
   },
   "description": {
-    "default": "Write and draw in SiYuan notes, on whiteboards and on PDFs. Organize PDFs by category and open them from their covers. Double-click to add text or images, drag blocks within the page, and link excerpts back to your notes.",
-    "zh_CN": "在思源正文、白板和 PDF 上手写画图。「源生笔迹-PDF仓库」按分类收好讲义，点封面就能打开。双击 PDF 页面打字、贴图，拖动块前的图标就能换位置。圈住题目，引用到正文，点链接跳回原页。"
+    "default": "Write and draw in SiYuan notes, on whiteboards and on PDFs. Organize PDFs by category and click a cover to resume reading. Double-click to type or paste images and drag blocks into place, even on added blank pages. Link excerpts back to your notes and jump to the original page.",
+    "zh_CN": "在思源正文、白板和 PDF 上写字画图。讲义按分类放进「源生笔迹-PDF仓库」，点封面接着上次的位置读。双击页面打字、贴图，拖动块标就能挪位置，插入的空白页也能用。圈住题目引用到正文，点链接跳回原页。"
   },
   "readme": {
     "default": "README.md"
