@@ -2,7 +2,7 @@
   "name": "siyuan-native-handwriting",
   "author": "jiangeeeeee",
   "url": "https://github.com/jiangeeeeee/siyuan-native-handwriting",
-  "version": "0.18.0",
+  "version": "0.19.0",
   "minAppVersion": "3.8.4",
   "backends": [
     "windows",
@@ -24,8 +24,8 @@
     "zh_CN": "源生笔迹"
   },
   "description": {
-    "default": "Write on imported PDFs, add margins and quote a selection in your notes. Zoom with Ctrl + wheel or the slider in the lower right.",
-    "zh_CN": "在思源里给 PDF 扩边、手写、摘题。按住 Ctrl 滚动滚轮，或拖动右下角滑块，放大图表和公式。"
+    "default": "Write in SiYuan notes, PDFs and whiteboards. Pause to align ink, smooth strokes, turn Chinese and English into handwriting fonts, or typeset a formula.",
+    "zh_CN": "在思源正文、PDF 和白板上手写。停笔后能自动排齐、平滑笔画，也能把中英文换成手写体，给分数、根号和上下标排版。"
   },
   "readme": {
     "default": "README.md"

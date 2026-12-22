@@ -1071,3 +1071,16 @@ PERFORMANCE OF THIS SOFTWARE.
 
 The annotated PDF exporter uses @pdf-lib/fontkit 1.1.1 (MIT) to read and subset fonts.
 Package and upstream attribution: https://www.npmjs.com/package/@pdf-lib/fontkit/v/1.1.1
+
+## Local handwriting and equation recognition
+
+All recognition assets in this build are bundled in beauty/. Inference runs locally.
+The names of the files below refer to the plugin package.
+
+- LXGW WenKai GB Regular 1.530 by LXGW and upstream authors (https://github.com/lxgw/LxgwWenKaiGB). Unmodified TTF and web preview subset. SIL Open Font License 1.1, beauty/OFL-wenkai.txt.
+- Ma Shan Zheng Regular by the Ma Shan Zheng Project Authors (https://github.com/googlefonts/mashanzheng). Unmodified Google Fonts TTF and web preview subset. SIL Open Font License 1.1, beauty/OFL-ma.txt.
+- PP-OCRv6 Small recognition by PaddlePaddle (https://huggingface.co/PaddlePaddle/PP-OCRv6_small_rec_onnx). ONNX model, with the ordered dictionary converted from inference.yml to JSON and CTC blank and space added. Locally modified to emit per-step token indices and maximum probabilities. Apache 2.0, beauty/LICENSE-Paddle.txt.
+- Formula recognition uses the Abel Notes math_ink weights and vocabulary, adapted to ONNX by jiangeeeeee. The model files, including adaptations, are licensed separately under CC BY-SA 4.0. See beauty/NOTICE-MathInk.txt and beauty/LICENSE-MathInk.txt for attribution, source, changes and terms.
+- ONNX Runtime Web 1.22.0 by Microsoft, MIT, beauty/LICENSE-onnx.txt and beauty/NOTICE-onnx.txt.
+- MathJax 3.2.2 (https://github.com/mathjax/MathJax-src), Apache 2.0, beauty/LICENSE-MathJax.txt. The local formula typesetter uses the TeX input and SVG output modules.
+- latin.onnx was trained locally using resized and geometrically augmented alphabetic strokes from 29 UPV training writers in Prat, F., Castro, M., Llorens, D., Marzal, A., & Vilar, J. (2008). UJI Pen Characters (Version 2). UCI Machine Learning Repository, https://archive.ics.uci.edu/dataset/177/ . Dataset licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). No original dataset files are distributed.
