@@ -2,7 +2,7 @@
   "name": "siyuan-native-handwriting",
   "author": "jiangeeeeee",
   "url": "https://github.com/jiangeeeeee/siyuan-native-handwriting",
-  "version": "0.19.0",
+  "version": "0.19.1",
   "minAppVersion": "3.8.4",
   "backends": [
     "windows",
@@ -24,8 +24,8 @@
     "zh_CN": "源生笔迹"
   },
   "description": {
-    "default": "Write in SiYuan notes, PDFs and whiteboards. Pause to align ink, smooth strokes, turn Chinese and English into handwriting fonts, or typeset a formula.",
-    "zh_CN": "在思源正文、PDF 和白板上手写。停笔后能自动排齐、平滑笔画，也能把中英文换成手写体，给分数、根号和上下标排版。"
+    "default": "Write in SiYuan notes, PDFs and whiteboards. Earlier Chinese characters can be typeset as you keep writing. Choose a handwriting font for Chinese and English, or typeset fractions, radicals and scripts.",
+    "zh_CN": "在思源正文、PDF 和白板上手写。连续写汉字时，前面的字可以先排好。中英文能换成手写体，分数、根号和上下标也能自动排版。"
   },
   "readme": {
     "default": "README.md"
