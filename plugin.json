@@ -2,7 +2,7 @@
   "name": "siyuan-native-handwriting",
   "author": "jiangeeeeee",
   "url": "https://github.com/jiangeeeeee/siyuan-native-handwriting",
-  "version": "0.19.2",
+  "version": "0.19.3",
   "minAppVersion": "3.8.4",
   "backends": [
     "windows",
@@ -21,11 +21,13 @@
   ],
   "displayName": {
     "default": "源生笔迹",
-    "zh_CN": "源生笔迹"
+    "zh_CN": "源生笔迹",
+    "zh-CN": "源生笔迹"
   },
   "description": {
     "default": "Write in notes, PDFs and whiteboards. Move or typeset selected strokes and switch back to your pen when you lift the eraser, even if it missed.",
-    "zh_CN": "在正文、PDF 和白板上手写，圈选笔迹就能移动、排字或还原。橡皮抬起后可自动换回原来的笔，擦空了也一样。"
+    "zh_CN": "在正文、PDF 和白板上手写，圈选笔迹就能移动、排字或还原。橡皮抬起后可自动换回原来的笔，擦空了也一样。",
+    "zh-CN": "在正文、PDF 和白板上手写，圈选笔迹就能移动、排字或还原。橡皮抬起后可自动换回原来的笔，擦空了也一样。"
   },
   "readme": {
     "default": "README.md"

@@ -1,4 +1,4 @@
-# 源生笔迹
+# 源生笔迹<br><sub><sup style="font-weight:400;opacity:0.84">OneNote 最好的替代品——思源笔记中的 badnote</sup></sub>
 
 | 功能和用法 | 操作动图（点开看大图） |
 | :--- | :---: |
@@ -18,7 +18,7 @@
 | **标记原文**<br>用鼠标选中 PDF 里的文字，就能加高亮、下划线或波浪线。扫描页选不中字，直接用马克笔划也行。 | [![选中讲义原文添加标注](docs/demos/v01616-markup.gif)](docs/demos/v01616-markup.gif) |
 | **图文和手写放在一起**<br>双击页面新建思源块，打字、贴图都可以。想挪一挪，按住块标拖动，拖到一半按 Esc 就会取消。 | [![拖动 PDF 上的图文块](docs/demos/v0172-drag.gif)](docs/demos/v0172-drag.gif) |
 | **给推导留一行**<br>点「插入空间」，从要补写的地方往下拖，下面的笔迹就会让出一块空白。要连图文块一起挪，可以在「更多 → PDF 页面」里勾选。 | [![下移笔迹，在两行之间添一步推导](docs/demos/v0170-space.gif)](docs/demos/v0170-space.gif) |
-| **插页和整页复制**<br>右键或长按缩略图，插入空白页、横线纸或方格纸。也能把这一页连同手写和图文块一起复制到同一窗口的另一份讲义里。 | [![在同一个窗口中跨 PDF 复制整页](docs/demos/v01616-transfer.gif)](docs/demos/v01616-transfer.gif) |
+| **插页和整页复制**<br>右键或长按缩略图，插入空白页、横线纸或方格纸。在同一窗口打开两份讲义，就能把整页复制到另一份里，手写和图文块会一起带过去。 | [![在同一个窗口中跨 PDF 复制整页](docs/demos/v01616-transfer.gif)](docs/demos/v01616-transfer.gif) |
 | **引用到正文**<br>把原题和解答一起圈住，点「引用到正文」。默认放到刚才的光标处。以后点笔记里的链接就能回到原页，点页上的角标也能找到引用。 | [![圈出一道题插回正文，再从正文跳回原页](docs/demos/v0160-backlink.gif)](docs/demos/v0160-backlink.gif) |
 | **清除本页手写**<br>在橡皮里点「清除本页手写笔迹」，保留高亮、图形和思源块。刚清掉的笔迹可以撤销找回来。 | [![只清除本页手写内容](docs/demos/v01616-erase.gif)](docs/demos/v01616-erase.gif) |
 | **作图工具**<br>拖出坐标系再画曲线，也能用直尺、圆规和现成的图形画几何图、流程图或电路图。 | [![拖出坐标系，再画函数曲线](docs/demos/v016-axes.gif)](docs/demos/v016-axes.gif) |
@@ -28,6 +28,11 @@
 | **导出与备份**<br>圈出一小块导出 PNG，也能把带批注的讲义另存为 PDF。想留一份以后还能改的笔迹，可以另外导出 JSON。 | [![选择要导出的笔迹和页面](docs/demos/v016-export.gif)](docs/demos/v016-export.gif) |
 
 ## 更新日志
+
+### 0.19.3 · 2026 年 12 月 26 日
+
+- 把 24 张操作动图放进了安装包。装好以后，打开「设置 → 集市 → 已下载 → 源生笔迹」，断网也能看，点一下还能放大。
+- 标题下添了一行小批注。想把整张功能表存下来，也可以[下载离线说明](https://github.com/jiangeeeeee/siyuan-native-handwriting/releases/download/v0.19.3/siyuan-native-handwriting-0.19.3-guide.zh-CN.html)，用浏览器打开就行。
 
 ### 0.19.2 · 2026 年 12 月 26 日
 
@@ -88,7 +93,7 @@
 
 在思源 3.8.4 或更高版本里，打开「设置 → 集市 → 插件」，搜索「源生笔迹」。启用后，点文档右上角的笔形按钮就能写。更新前先保存笔记。
 
-[下载 0.19.2 安装包](https://github.com/jiangeeeeee/siyuan-native-handwriting/releases/download/v0.19.2/package.zip)　·　[使用指南](https://github.com/jiangeeeeee/siyuan-native-handwriting/blob/v0.19.2/docs/%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97.md)　·　[更多动图](https://github.com/jiangeeeeee/siyuan-native-handwriting/blob/v0.19.2/docs/%E5%8A%A8%E5%9B%BE%E7%B4%A2%E5%BC%95.md)　·　[反馈问题](https://github.com/jiangeeeeee/siyuan-native-handwriting/issues)
+[下载 0.19.3 安装包](https://github.com/jiangeeeeee/siyuan-native-handwriting/releases/download/v0.19.3/package.zip)　·　[使用指南](https://github.com/jiangeeeeee/siyuan-native-handwriting/blob/v0.19.3/docs/%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97.md)　·　[更多动图](https://github.com/jiangeeeeee/siyuan-native-handwriting/blob/v0.19.3/docs/%E5%8A%A8%E5%9B%BE%E7%B4%A2%E5%BC%95.md)　·　[反馈问题](https://github.com/jiangeeeeee/siyuan-native-handwriting/issues)
 
 - 文字和公式在本机识别，字体和模型都随插件安装。两行字贴得太近，仍有可能认错，排版后可以圈选还原。识别演示使用示例笔画，结果来自本机识别。
 - 只想删掉正文里的 PDF 链接，选「仅移除当前引用」。删除整份 PDF 前会检查引用并备份。要找回讲义，点「更多 → 恢复已删除的 PDF」。
