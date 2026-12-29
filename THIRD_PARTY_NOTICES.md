@@ -1,5 +1,11 @@
 # Third-party notices
 
+## Arimo
+
+Latin variable font from @fontsource-variable/arimo 6.0.1, distributed unmodified.
+Copyright 2026 The Arimo Project Authors (https://github.com/googlefonts/arimo).
+SIL Open Font License 1.1. See OFL-arimo.txt.
+
 ## perfect-freehand
 
 MIT License
