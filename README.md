@@ -40,26 +40,24 @@
 | **🗂️ 分层讲题**<br>题目放一层，答案另放一层，用小眼睛切换显示。锁住不想改的那层，写解答时就不会碰到题目。 | [![把答案画在另一层，隐藏后再显示](docs/demos/v0192-layers.gif)](docs/demos/v0192-layers.gif) |
 | **🔦 激光笔**<br>讲图时沿着曲线指一遍，轨迹过一会儿自己淡掉。想让同学多看一眼，可以调长停留时间。 | [![用激光笔指示图中的位置](docs/demos/09-laser.gif)](docs/demos/09-laser.gif) |
 | **🎨 工具栏和主题**<br>拖动六点手柄换位置，调透明度，或把工具栏收成一支小笔。「更多 → 主题与外观」里有六套主题，也可以自己配色。 | [![切换工具栏和纸张配色](docs/demos/v0170-themes.gif)](docs/demos/v0170-themes.gif) |
-| **📤 导出批注**<br>笔迹可以导出为图片或 SVG。想把整份习题发给同学，也能把带批注的讲义另存为 PDF。 | [![导出带有手写批注的 PDF](docs/demos/v016-export.gif)](docs/demos/v016-export.gif) |
+| **📤 导出批注**<br>在 PDF 页面笔记里点「更多」→「PDF 文档」，把题目和手写答案一起带走。只要笔迹，也能导出图片或 SVG。 | [![导出带有手写批注的 PDF](docs/demos/v016-export.gif)](docs/demos/v016-export.gif) |
 | **💾 备份和恢复**<br>换设备前，先把笔迹导出成 JSON。用思源同步工作空间后，在新设备上打开原文档，确认笔迹和附件都在。 | [![导出一份以后还能编辑的笔迹备份](docs/demos/v016-backup.gif)](docs/demos/v016-backup.gif) |
 
 ## 更新日志
 
-### 0.20.0 · 2026 年 12 月 29 日
+### 0.20.1 · 2026 年 12 月 30 日
 
 | 这次改了什么 | 用起来有什么变化 |
 | :--- | :--- |
-| 📏 批注宽度 | 正文从第一笔起记住书写时的宽度、字号和行距。同步到窄屏后按比例缩小，也可以临时改成随窗口换行。 |
-| 🖋️ 画笔和笔盒 | 打开正文手写就能下笔。常用的笔可以按颜色、笔尖、粗细和压感保存，随时替换或移出笔盒。 |
-| 📝 右侧留白 | 给正文右侧加一块草稿区。手指平移、鼠标中键拖动都能在原文和草稿之间来回看。 |
-| 📘 右上角的小标记 | 叠页带斜线代表有笔迹隐藏，蓝色小本子代表这篇笔记里有白板。点图标就能打开。 |
-| ✍️ 圈选和翻页 | 手写笔圈选时，手指仍能翻页。安卓正文笔迹较多时，减少了重复绘制。 |
-| 🎞️ 离线说明 | 这次补录了 7 段新演示。安装包里共收录 40 段，断网也能看。 |
+| 📄 导出 PDF | 修复了导出页面笔记时底图消失、手写答案盖住下一题的问题。旋转过的讲义、加宽的页边和加在页尾的草稿区也按原页定位。 |
+| 🖋️ 手写和打字 | 附件上写过的批注和后来补的手写一起导出。页内文字块按 PDF 页面排版，窄屏导出时不会跟着放大。 |
+| 📎 文件核对 | PDF 和页面笔记还没同步完整时，会提示稍后再试，避免导出缺页的文件。 |
 
 ### 以前的版本
 
 | 版本 | 更新 |
 | --- | --- |
+| 0.20.0 | 正文记住批注宽度，右侧能留白打草稿。新增笔盒、隐藏图层和白板提示。用笔圈选时，手指可以翻页。离线说明收录 40 段动图。 |
 | 0.19.3 | 安装包带上 24 段操作动图。在思源里打开插件说明就能看，点一下还能放大。 |
 | 0.19.2 | 橡皮抬起后可自动切回原笔。修正悬笔后连线、误擦到左上角、笔侧键和连续撤销的问题。源生工作台可回到上次读过的讲义页。 |
 | 0.19.1 | 连写时先排好认准的汉字。改进上下两行、中英文大小写、单词间距和公式上下标的识别。圈住已排好的文字，可以按原笔迹重新识别。 |
@@ -109,9 +107,9 @@
 
 | 想做什么 | 从这里开始 |
 | :--- | :--- |
-| 📦 安装 | 在思源 3.8.4 或更高版本打开「设置 → 集市 → 插件」，搜索「源生笔迹」。也可以[下载 0.20.0 安装包](https://github.com/jiangeeeeee/siyuan-native-handwriting/releases/download/v0.20.0/package.zip)后从本地安装。更新前先保存笔记。 |
-| 🎞️ 看动图 | 打开「设置 → 集市 → 已下载 → 源生笔迹」，或[下载含 40 段动图的离线说明](https://github.com/jiangeeeeee/siyuan-native-handwriting/releases/download/v0.20.0/siyuan-native-handwriting-0.20.0-guide.zh-CN.html)，用浏览器打开。 |
-| 📖 查步骤 | [使用指南](https://github.com/jiangeeeeee/siyuan-native-handwriting/blob/v0.20.0/docs/%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97.md)　·　[动图索引](https://github.com/jiangeeeeee/siyuan-native-handwriting/blob/v0.20.0/docs/%E5%8A%A8%E5%9B%BE%E7%B4%A2%E5%BC%95.md)　·　[反馈问题](https://github.com/jiangeeeeee/siyuan-native-handwriting/issues) |
+| 📦 安装 | 在思源 3.8.4 或更高版本打开「设置 → 集市 → 插件」，搜索「源生笔迹」。也可以[下载 0.20.1 安装包](https://github.com/jiangeeeeee/siyuan-native-handwriting/releases/download/v0.20.1/package.zip)后从本地安装。更新前先保存笔记。 |
+| 🎞️ 看动图 | 打开「设置 → 集市 → 已下载 → 源生笔迹」，或[下载含 40 段动图的离线说明](https://github.com/jiangeeeeee/siyuan-native-handwriting/releases/download/v0.20.1/siyuan-native-handwriting-0.20.1-guide.zh-CN.html)，用浏览器打开。 |
+| 📖 查步骤 | [使用指南](https://github.com/jiangeeeeee/siyuan-native-handwriting/blob/v0.20.1/docs/%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97.md)　·　[动图索引](https://github.com/jiangeeeeee/siyuan-native-handwriting/blob/v0.20.1/docs/%E5%8A%A8%E5%9B%BE%E7%B4%A2%E5%BC%95.md)　·　[反馈问题](https://github.com/jiangeeeeee/siyuan-native-handwriting/issues) |
 | 📏 看旧批注 | 没有记录宽度的旧笔记，会按原段落和笔迹位置估算。设备字体或主题不同，换行仍可能有差异。 |
 | 📝 核对识别结果 | 字体和识别模型随插件安装，文字和公式在本机处理。两行字挤在一起，或上下标写得太近，可能会认错。圈住那一行就能重新识别或还原。 |
 | 🗑️ 删除和找回 PDF | 只删正文链接，选「仅移除当前引用」。删除整份 PDF 前会检查引用并备份。想找回讲义，在「更多」里点「恢复已删除的 PDF」。 |
