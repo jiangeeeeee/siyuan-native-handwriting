@@ -45,6 +45,12 @@
 
 ## 更新日志
 
+### 0.20.2 · 2026 年 12 月 31 日
+
+| 这次改了什么 | 用起来有什么变化 |
+| :--- | :--- |
+| 📄 导出 PDF | 修复了导出 PDF 时页内图文与手写批注错位的问题。 |
+
 ### 0.20.1 · 2026 年 12 月 30 日
 
 | 这次改了什么 | 用起来有什么变化 |
@@ -107,9 +113,9 @@
 
 | 想做什么 | 从这里开始 |
 | :--- | :--- |
-| 📦 安装 | 在思源 3.8.4 或更高版本打开「设置 → 集市 → 插件」，搜索「源生笔迹」。也可以[下载 0.20.1 安装包](https://github.com/jiangeeeeee/siyuan-native-handwriting/releases/download/v0.20.1/package.zip)后从本地安装。更新前先保存笔记。 |
-| 🎞️ 看动图 | 打开「设置 → 集市 → 已下载 → 源生笔迹」，或[下载含 40 段动图的离线说明](https://github.com/jiangeeeeee/siyuan-native-handwriting/releases/download/v0.20.1/siyuan-native-handwriting-0.20.1-guide.zh-CN.html)，用浏览器打开。 |
-| 📖 查步骤 | [使用指南](https://github.com/jiangeeeeee/siyuan-native-handwriting/blob/v0.20.1/docs/%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97.md)　·　[动图索引](https://github.com/jiangeeeeee/siyuan-native-handwriting/blob/v0.20.1/docs/%E5%8A%A8%E5%9B%BE%E7%B4%A2%E5%BC%95.md)　·　[反馈问题](https://github.com/jiangeeeeee/siyuan-native-handwriting/issues) |
+| 📦 安装 | 在思源 3.8.4 或更高版本打开「设置 → 集市 → 插件」，搜索「源生笔迹」。也可以[下载 0.20.2 安装包](https://github.com/jiangeeeeee/siyuan-native-handwriting/releases/download/v0.20.2/package.zip)后从本地安装。更新前先保存笔记。 |
+| 🎞️ 看动图 | 打开「设置 → 集市 → 已下载 → 源生笔迹」，或[下载含 40 段动图的离线说明](https://github.com/jiangeeeeee/siyuan-native-handwriting/releases/download/v0.20.2/siyuan-native-handwriting-0.20.2-guide.zh-CN.html)，用浏览器打开。 |
+| 📖 查步骤 | [使用指南](https://github.com/jiangeeeeee/siyuan-native-handwriting/blob/v0.20.2/docs/%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97.md)　·　[动图索引](https://github.com/jiangeeeeee/siyuan-native-handwriting/blob/v0.20.2/docs/%E5%8A%A8%E5%9B%BE%E7%B4%A2%E5%BC%95.md)　·　[反馈问题](https://github.com/jiangeeeeee/siyuan-native-handwriting/issues) |
 | 📏 看旧批注 | 没有记录宽度的旧笔记，会按原段落和笔迹位置估算。设备字体或主题不同，换行仍可能有差异。 |
 | 📝 核对识别结果 | 字体和识别模型随插件安装，文字和公式在本机处理。两行字挤在一起，或上下标写得太近，可能会认错。圈住那一行就能重新识别或还原。 |
 | 🗑️ 删除和找回 PDF | 只删正文链接，选「仅移除当前引用」。删除整份 PDF 前会检查引用并备份。想找回讲义，在「更多」里点「恢复已删除的 PDF」。 |
