@@ -2,22 +2,13 @@
   "name": "siyuan-native-handwriting",
   "author": "jiangeeeeee",
   "url": "https://github.com/jiangeeeeee/siyuan-native-handwriting",
-  "version": "0.20.2",
+  "version": "0.20.3",
   "minAppVersion": "3.8.4",
   "backends": [
-    "windows",
-    "linux",
-    "darwin",
-    "android",
-    "ios",
-    "harmony"
+    "all"
   ],
   "frontends": [
-    "desktop",
-    "desktop-window",
-    "mobile",
-    "browser-desktop",
-    "browser-mobile"
+    "all"
   ],
   "displayName": {
     "default": "源生笔迹",
@@ -25,9 +16,9 @@
     "zh-CN": "源生笔迹"
   },
   "description": {
-    "default": "Write in notes, PDFs and whiteboards. Keep the original column width across screens, add room in the right margin and save your favorite pens for one-tap switching.",
-    "zh_CN": "在思源正文、PDF 和白板上手写。正文记住批注时的宽度，右侧可以留白，常用的笔装进笔盒，点一下就能换。",
-    "zh-CN": "在思源正文、PDF 和白板上手写。正文记住批注时的宽度，右侧可以留白，常用的笔装进笔盒，点一下就能换。"
+    "default": "Write in notes, PDFs and whiteboards. Delete or restore pages, find the current thumbnail, and make space in notes. Improved image annotations and mobile compatibility.",
+    "zh_CN": "在思源正文、PDF 和白板上手写。新版支持 PDF 删页、恢复和缩略图定位，正文可直接落笔、插入空间，优化图片批注和移动端兼容性。",
+    "zh-CN": "在思源正文、PDF 和白板上手写。新版支持 PDF 删页、恢复和缩略图定位，正文可直接落笔、插入空间，优化图片批注和移动端兼容性。"
   },
   "readme": {
     "default": "README.md"

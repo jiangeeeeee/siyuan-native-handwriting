@@ -2,7 +2,7 @@
 
 | 功能和用法 | 操作动图（点开看大图） |
 | :--- | :---: |
-| **🖋️ 打开就写**<br>点文档右上角的小笔，直接在正文上写。想先挑工具，可以在「更多」里关掉「进入正文手写时直接用笔」。 | [![点开手写，给导数画一条切线](docs/demos/v0200-start.gif)](docs/demos/v0200-start.gif) |
+| **🖋️ 打开就写**<br>点文档右上角的小笔就能写。用快捷键进入手写时，是否直接用笔可以在「更多」里设置。 | [![点开手写，给导数画一条切线](docs/demos/v0200-start.gif)](docs/demos/v0200-start.gif) |
 | **🖌️ 随身笔盒**<br>蓝笔写推导，红笔改错，马克笔画重点。调好笔，点笔盒里的「＋」存下，最多放 12 支。再点一次「笔盒」就能收起。 | [![打开笔盒，换红笔、黄笔和蓝笔，再收起](docs/demos/v0200-tray.gif)](docs/demos/v0200-tray.gif) |
 | **📏 记住批注宽度**<br>电脑上画的线，换到手机上也能对着原来那行字。窄屏会把整页缩小。想临时换行读，点「更多 → 跟随窗口」，读完再点「恢复批注宽度」。 | [![同一篇笔记从宽屏切到窄屏，核对下划线和对勾](docs/demos/v0200-paper.gif)](docs/demos/v0200-paper.gif) |
 | **📝 在右边打草稿**<br>点「更多 → 右侧留白」，拖滑块调宽度。用一根手指或按住鼠标中键平移，也能点「左右切换」。收起留白后，旁边写的字还在。 | [![在正文右边画阻尼振动，再拖回正文](docs/demos/v0200-margin.gif)](docs/demos/v0200-margin.gif) |
@@ -24,13 +24,13 @@
 | **↩️ 核对和还原**<br>圈住认错的几个字，点「美化或还原笔迹 → 重新识别」。改好再点「应用」，也可以直接选「还原原迹」。 | [![圈住已经排好的字，重新识别并核对](docs/demos/v0191-retry.gif)](docs/demos/v0191-retry.gif) |
 | **📥 导入 PDF**<br>在正文点「插入 PDF」，选好文件和分类，直接打开讲义。原文、手写和键盘输入都在同一页。 | [![从笔记导入讲义](docs/demos/v0172-import.gif)](docs/demos/v0172-import.gif) |
 | **📚 封面书架**<br>在「源生笔迹-PDF仓库」按课程分类，每行可以摆 1 到 6 本。封面下方有书名、页数和上次编辑时间。旧讲义先到「未分类」里找。想删整本，点封面旁的「⋯」。 | [![调整书架每行显示的封面数](docs/demos/v0172-shelf.gif)](docs/demos/v0172-shelf.gif) |
-| **🔖 接着上次读**<br>点封面，回到这台设备上次读到的位置。大纲能跳到章节，缩略图下方输入页码，按回车就能翻过去。 | [![重新打开讲义，回到上次阅读的位置](docs/demos/v0173-resume.gif)](docs/demos/v0173-resume.gif) |
+| **🔖 接着上次读**<br>点封面，回到这台设备上次读到的位置。打开缩略图会对准当前页。用大纲跳章节，或在下方输入页码，按回车翻页。 | [![重新打开讲义，回到上次阅读的位置](docs/demos/v0173-resume.gif)](docs/demos/v0173-resume.gif) |
 | **⭐ 收藏重点页**<br>点亮缩略图上的小星星，复习时打开「收藏」就能挨页看。再点一下星星，就从收藏里移除。 | [![点亮星星，到收藏栏找重点页](docs/demos/v01616-favorites.gif)](docs/demos/v01616-favorites.gif) |
 | **🔎 放大和扩边**<br>双指捏合、拖动缩放滑块，或按住 Ctrl 滚动滚轮，Mac 也能按 ⌘。页边快写满了，点「扩充页面」再添一块空白。 | [![扩展讲义的页边](docs/demos/v016-pages.gif)](docs/demos/v016-pages.gif) |
 | **🖍️ 给原文画重点**<br>用鼠标拖选 PDF 文字，加高亮、下划线或波浪线。遇到选不中文字的扫描页，换支马克笔直接画。 | [![选中原文，添加高亮和下划线](docs/demos/v01616-markup.gif)](docs/demos/v01616-markup.gif) |
 | **🧩 在讲义上打字、贴图**<br>双击页面建一个思源块，按住块标就能拖动。想取消拖动，按 Esc。把文字删光，再点别处，空块会自动收起。 | [![按住块标移动页内文字](docs/demos/v0172-drag.gif)](docs/demos/v0172-drag.gif) |
-| **↕️ 给推导补一步**<br>点「插入空间」，从缺的那一步往下拖，下面的笔迹跟着挪，原题留在原位。想带着图文块一起挪，在「更多 → PDF 页面」里勾选。 | [![向下拉开两步推导之间的距离](docs/demos/v0170-space.gif)](docs/demos/v0170-space.gif) |
-| **📑 插页、复制和剪切**<br>右键或长按缩略图，加一页空白纸、横线纸或方格纸。在同一窗口打开两份讲义，还能跨 PDF 粘贴整页，连同手写和图文块一起带过去。 | [![把整页笔记复制到另一份 PDF](docs/demos/v01616-transfer.gif)](docs/demos/v01616-transfer.gif) |
+| **↕️ 给推导补一步**<br>正文和 PDF 都能用「插入空间」。从缺的那一步向下拖，线下的笔迹一起挪，原文留在原位。PDF 还可以在「更多」里勾选同时移动思源块。 | [![向下拉开两步推导之间的距离](docs/demos/v0170-space.gif)](docs/demos/v0170-space.gif) |
+| **📑 插页、删页和整页复制**<br>右键 PDF 页面或长按缩略图，可以插页、跨 PDF 复制或剪切整页。删页保留原附件，点「恢复上次删除的页面」找回笔迹和图文块。 | [![把整页笔记复制到另一份 PDF](docs/demos/v01616-transfer.gif)](docs/demos/v01616-transfer.gif) |
 | **🔗 把原题引到错题本**<br>圈住题目和解答，点「引用到正文」。默认插在刚才的光标处，也能另选文档。点链接回到原页，点页上的角标查看引用。 | [![圈选原题，插入引用并回到原页](docs/demos/v0160-backlink.gif)](docs/demos/v0160-backlink.gif) |
 | **🧹 擦掉一页，重新做题**<br>在「橡皮」里点「清除本页手写笔迹」，高亮、图形和思源块都保留。想看看刚才的解法，点撤销。 | [![只清除当前页的手写](docs/demos/v01616-erase.gif)](docs/demos/v01616-erase.gif) |
 | **📈 坐标系和工程图**<br>从「插入图形」里选好图形，再拖出大小。可以画坐标系、折线、几何图、流程图和电路元件。 | [![拖出一组直角坐标轴](docs/demos/v016-axes.gif)](docs/demos/v016-axes.gif) |
@@ -44,6 +44,13 @@
 | **💾 备份和恢复**<br>换设备前，先把笔迹导出成 JSON。用思源同步工作空间后，在新设备上打开原文档，确认笔迹和附件都在。 | [![导出一份以后还能编辑的笔迹备份](docs/demos/v016-backup.gif)](docs/demos/v016-backup.gif) |
 
 ## 更新日志
+
+### 0.20.3 · 2027 年 1 月 2 日
+
+| 这次改了什么 | 用起来有什么变化 |
+| :--- | :--- |
+| 📄 PDF | 打开缩略图就能看到当前页。右键页面或缩略图可删页、恢复，文字块保留思源菜单。 |
+| 🖋️ 正文 | 点小笔直接写，向下拖动可插入空间。减少图片批注时的重复计算，更新移动端兼容声明。 |
 
 ### 0.20.2 · 2026 年 12 月 31 日
 
@@ -113,9 +120,9 @@
 
 | 想做什么 | 从这里开始 |
 | :--- | :--- |
-| 📦 安装 | 在思源 3.8.4 或更高版本打开「设置 → 集市 → 插件」，搜索「源生笔迹」。也可以[下载 0.20.2 安装包](https://github.com/jiangeeeeee/siyuan-native-handwriting/releases/download/v0.20.2/package.zip)后从本地安装。更新前先保存笔记。 |
-| 🎞️ 看动图 | 打开「设置 → 集市 → 已下载 → 源生笔迹」，或[下载含 40 段动图的离线说明](https://github.com/jiangeeeeee/siyuan-native-handwriting/releases/download/v0.20.2/siyuan-native-handwriting-0.20.2-guide.zh-CN.html)，用浏览器打开。 |
-| 📖 查步骤 | [使用指南](https://github.com/jiangeeeeee/siyuan-native-handwriting/blob/v0.20.2/docs/%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97.md)　·　[动图索引](https://github.com/jiangeeeeee/siyuan-native-handwriting/blob/v0.20.2/docs/%E5%8A%A8%E5%9B%BE%E7%B4%A2%E5%BC%95.md)　·　[反馈问题](https://github.com/jiangeeeeee/siyuan-native-handwriting/issues) |
+| 📦 安装 | 在思源 3.8.4 或更高版本打开「设置 → 集市 → 插件」，搜索「源生笔迹」。也可以[下载 0.20.3 安装包](https://github.com/jiangeeeeee/siyuan-native-handwriting/releases/download/v0.20.3/package.zip)后从本地安装。更新前先保存笔记。 |
+| 🎞️ 看动图 | 打开「设置 → 集市 → 已下载 → 源生笔迹」，或[下载含 40 段动图的离线说明](https://github.com/jiangeeeeee/siyuan-native-handwriting/releases/download/v0.20.3/siyuan-native-handwriting-0.20.3-guide.zh-CN.html)，用浏览器打开。 |
+| 📖 查步骤 | [使用指南](https://github.com/jiangeeeeee/siyuan-native-handwriting/blob/v0.20.3/docs/%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97.md)　·　[动图索引](https://github.com/jiangeeeeee/siyuan-native-handwriting/blob/v0.20.3/docs/%E5%8A%A8%E5%9B%BE%E7%B4%A2%E5%BC%95.md)　·　[反馈问题](https://github.com/jiangeeeeee/siyuan-native-handwriting/issues) |
 | 📏 看旧批注 | 没有记录宽度的旧笔记，会按原段落和笔迹位置估算。设备字体或主题不同，换行仍可能有差异。 |
 | 📝 核对识别结果 | 字体和识别模型随插件安装，文字和公式在本机处理。两行字挤在一起，或上下标写得太近，可能会认错。圈住那一行就能重新识别或还原。 |
 | 🗑️ 删除和找回 PDF | 只删正文链接，选「仅移除当前引用」。删除整份 PDF 前会检查引用并备份。想找回讲义，在「更多」里点「恢复已删除的 PDF」。 |
